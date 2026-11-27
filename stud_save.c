@@ -10,7 +10,6 @@ void save(ST*ptr)
 		fprintf(stderr,"No Record....\n");
 		return;
 	}
-	/* make a copy of the list and sort it by roll number */
 	temp=ptr;
 	while(temp!=NULL)
 	{
@@ -63,7 +62,6 @@ void save(ST*ptr)
 		temp=temp->next;
 	}
 	fclose(fs);
-	/* free the copy */
 	while(head!=NULL)
 	{
 		temp=head;
