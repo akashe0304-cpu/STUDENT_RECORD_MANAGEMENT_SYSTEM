@@ -42,10 +42,6 @@ void sort(ST**ptr,ST*p)
 		       }
 		       printf("sort done\n");
 		       show(p);
-		       printf("if you want to save in file :y/n\n");
-		       scanf(" %c",&a);
-		       if(('y'==a)||('Y'==a))
-			       save(p);
 		       return;
 		case 2:while(cnt!=0)
 		       {
